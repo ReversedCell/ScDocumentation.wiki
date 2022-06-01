@@ -1,4 +1,5 @@
 Firstly, you must patch client following this [guide](https://github.com/ReversedCell/ScDocumentation/wiki/Encryption-Setup)
+<br>
 Here's protocol of supercell's encryption.
 
 1. Client sends `10100 (ClientHelloMessage)`
